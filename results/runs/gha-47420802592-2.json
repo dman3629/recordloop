@@ -1,0 +1,30 @@
+{
+ "run_id": "gha-47420802592-2",
+ "lane": "search",
+ "started": "2026-12-04T20:40:51+00:00",
+ "wall_s": 547.9,
+ "targets": [
+  {
+   "n": 214,
+   "k": 25,
+   "status": "llm_unavailable",
+   "error": null,
+   "resumed_from": "/home/runner/work/recordloop/recordloop/openevolve_state/214_25/checkpoints/checkpoint_3023",
+   "iterations_reached": 3023,
+   "best_metrics": {
+    "combined_score": 0.8043478260869565,
+    "best_d": 74,
+    "table_lower": 78,
+    "table_upper": 92,
+    "beats_table": 0,
+    "candidates": 8,
+    "elapsed_s": 19.31454086303711
+   },
+   "new_certs": [],
+   "usd_spent_est": 0.0
+  }
+ ],
+ "stopped_reason": "llm_unavailable",
+ "budget_remaining_usd": 60.0,
+ "paused": false
+}
