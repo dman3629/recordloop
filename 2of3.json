@@ -1,0 +1,18 @@
+{
+ "run_id": "gha-47564385291-2",
+ "n": 214,
+ "k": 25,
+ "iteration": 3023,
+ "best_d": 74,
+ "table_lower": 78,
+ "table_upper": 92,
+ "beats_table": 0,
+ "llm_calls_ok": 0,
+ "llm_calls_failed": 25,
+ "last_llm_ok_at": null,
+ "breaker_state": "tripped: 25 consecutive failed LLM calls",
+ "est_usd": 0.0,
+ "group": "2of3",
+ "stage": "llm_unavailable",
+ "updated_at": "2026-12-05T20:26:16+00:00"
+}
