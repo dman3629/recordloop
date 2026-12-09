@@ -22,5 +22,5 @@ full_rewrite_probability: 0.1
 num_top_programs: 3
 num_diverse_programs: 2
 eval:
-  time_budget_s: 40
+  time_budget_s: 30
   max_candidates: 8
