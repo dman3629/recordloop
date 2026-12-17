@@ -1,0 +1,18 @@
+{
+ "run_id": "gha-50167254527-2",
+ "n": 213,
+ "k": 22,
+ "iteration": 4200,
+ "best_d": 78,
+ "table_lower": 80,
+ "table_upper": 93,
+ "beats_table": 0,
+ "llm_calls_ok": 150,
+ "llm_calls_failed": 0,
+ "last_llm_ok_at": "2026-12-17T23:01:52+00:00",
+ "breaker_state": "ok",
+ "est_usd": 0.2751,
+ "group": "2of3",
+ "stage": "done",
+ "updated_at": "2026-12-17T23:02:04+00:00"
+}
